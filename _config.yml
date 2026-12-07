@@ -22,7 +22,7 @@ repository               : "ruikelyu/ruikelyu.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "rklyu.png"
+  avatar           : "rklyu.jpg"
   name             : "Ruike Lyu"
   pronouns         : "he/him"  
   bio              : "Postdoctoral Research Scientist at Columbia University, studying industrial demand flexibility and energy infrastructure."
@@ -139,7 +139,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "rklyu.png"  # Open Graph/Twitter default site image
+og_image                 : "rklyu.jpg"  # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
