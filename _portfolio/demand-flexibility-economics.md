@@ -34,8 +34,12 @@ I developed a life-cycle cost framework that compares industrial and data-center
 
 This work supports a broader research agenda on a **demand flexibility economy**: defining flexibility as a dependable service and designing utility procurement, bilateral contracts, and organized markets that translate its system value into stable incentives for firms.
 
+## Video
+
+{% include youtube.html id="z7ECeLle2jE" title="Do we still need demand flexibility as batteries get cheaper?" %}
+
 ## Current outputs and next steps
 
-- [Do We Still Need Demand Flexibility as Batteries Become Cheaper? A Levelized Cost Perspective](https://arxiv.org/abs/2608.07348), manuscript under review
+- [Do We Still Need Demand Flexibility as Batteries Become Cheaper? A Levelized Cost Perspective](https://arxiv.org/abs/2608.07348), manuscript under review · [video](https://youtu.be/z7ECeLle2jE)
 
 The next stage links system-level avoided costs with firm-level investment models to compare availability payments, performance payments, contract duration, and verification requirements for seasonal and other forms of large-load flexibility.
