@@ -66,6 +66,7 @@ Selected Publications
 
 Honors and Awards
 ======
+* Zijing Scholar Fellowship (one of 10 recipients university-wide), Tsinghua University (2026)
 * Outstanding Doctoral Dissertation, Tsinghua University (2026)
 * Finalist, Top 10 Rising Stars in Research, Tsinghua University (2026)
 * Best Presentation Award (one of two), IEEE PES Ph.D. Dissertation Challenge (2025)
