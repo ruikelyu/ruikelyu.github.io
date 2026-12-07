@@ -48,7 +48,7 @@ Selected Publications
 **Preprints and manuscripts under review**
 
 * **R. Lyu** and B. Xu, “[Coordinating Distributed AI Servers with Industrial Loads to Reduce Grid-Interconnection Needs](https://arxiv.org/abs/2611.18951),” [arXiv:2611.18951](https://arxiv.org/abs/2611.18951), 2026.
-* **R. Lyu** and T. Li, “[Do We Still Need Demand Flexibility as Batteries Become Cheaper? A Levelized Cost Perspective](https://arxiv.org/abs/2608.07348),” *Energy Conversion and Management*, under review; [arXiv:2608.07348](https://arxiv.org/abs/2608.07348).
+* **R. Lyu**, “[Do We Still Need Demand Flexibility as Batteries Become Cheaper? A Levelized Cost Perspective](https://arxiv.org/abs/2608.07348),” *Energy Conversion and Management*, under review; [arXiv:2608.07348](https://arxiv.org/abs/2608.07348).
 
 **Journal articles**
 
