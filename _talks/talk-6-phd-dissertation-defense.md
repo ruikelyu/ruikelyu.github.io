@@ -6,7 +6,7 @@ permalink: /talks/talk-6-phd-dissertation-defense
 venue: "Department of Electrical Engineering, Tsinghua University"
 date: 2026-05-24
 location: "Beijing, China"
-slidesurl: "/files/Slides_phd_disseration_defense_Ruike_Lyu.pdf"
+slidesurl: "/files/Ruike_Lyu_PhD_Defense_Slides_CN.pdf"
 ---
 
 ## Dissertation Defense
@@ -17,4 +17,5 @@ The dissertation, titled "面向市场化互动的工业负荷建模与优化决
 
 ## Slides
 
-[Download dissertation defense slides](/files/Slides_phd_disseration_defense_Ruike_Lyu.pdf)
+- [Chinese: dissertation defense slides](/files/Ruike_Lyu_PhD_Defense_Slides_CN.pdf) (May 2026, as presented at the defense)
+- [English: thesis talk slides](/files/Ruike_Lyu_PhD_Defense_Slides_EN.pdf) (November 2026, an English version of the same work)
