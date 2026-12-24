@@ -68,9 +68,9 @@ Honors and Awards
 ======
 * Zijing Scholar Fellowship (one of 10 recipients university-wide), Tsinghua University (2026)
 * Outstanding Doctoral Dissertation, Tsinghua University (2026)
-* Finalist, Top 10 Rising Stars in Research, Tsinghua University (2026)
+* Finalist, Top 10 Rising Stars in Research (清华大学学术新秀), Tsinghua University (2026)
 * Best Presentation Award (one of two), IEEE PES Ph.D. Dissertation Challenge (2025)
 * Best Oral Presentation Award, PCCC Student Networking Session, IEEE PES General Meeting (2025)
 * National Scholarship for Graduate Students, Ministry of Education of China (2025, 2023)
-* Finalist, University-wide Top 10 Students, Tsinghua University (2025)
+* Finalist, University-wide Top 10 Graduate Students (清华大学研究生特等奖学金), Tsinghua University (2025)
 * Outstanding Senior Thesis, Tsinghua University (2021)
